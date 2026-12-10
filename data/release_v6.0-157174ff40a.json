@@ -1,0 +1,21 @@
+{
+  "release_version": "release/v6.0-157174ff40a",
+  "scan_date": "2026-12-10T00:54:49.742854Z",
+  "tool_version": "1.5.0",
+  "total_components": 0,
+  "vulnerabilities": [],
+  "summary": {
+    "total_vulnerabilities": 0,
+    "by_severity": {
+      "CRITICAL": 0,
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0
+    }
+  },
+  "metadata": {
+    "scanner": "esp-idf-security-dashboard",
+    "scan_method": "git-release-branch",
+    "docker_image": null
+  }
+}
